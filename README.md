@@ -182,26 +182,6 @@ My AI engineering portfolio is driven by a focus on scalable, autonomous decisio
 *   **Ongoing Work:** Prototyping quantum-safe RAG environments and adversarial testing against state-of-the-art legal AI models.
 *   **Future Publications:** Preparing whitepapers on defensive strategies for institutional AI governance against hybrid cyber-legal attacks.
 
----
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=3447-OFFICIAL&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="180em" src="https://streak-stats.demolab.com?user=3447-OFFICIAL&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=3447-OFFICIAL&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=3447-OFFICIAL&theme=github_dark" />
-</p>
-
-<p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=3447-OFFICIAL&theme=github_dark" />
-</p>
 
 ---
 
