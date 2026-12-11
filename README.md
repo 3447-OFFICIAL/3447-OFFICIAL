@@ -1,33 +1,27 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Building%20Secure%20Intelligent%20Systems&fontSize=40&fontAlign=50&fontAlignY=40&desc=AI%20Engineer%20•%20Cybersecurity%20Researcher&descAlign=50&descAlignY=65" width="100%" />
 
-  <h3>AI Engineer | Cybersecurity Researcher | Full Stack Developer</h3>
-  
-  <p align="center">
-    Researching and Engineering Secure AI Systems for Enterprise, Finance, and Cyber Defense.
+  <img src="assets/banner.svg?v=1" width="100%" alt="Building Secure Intelligent Systems — AI Engineer | Cybersecurity Researcher | Full Stack Developer" />
+
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=AI+Engineer+%7C+Cybersecurity+Researcher+%7C+Full+Stack+Developer;Researching+and+Engineering+Secure+AI+Systems;for+Enterprise%2C+Finance%2C+and+Cyber+Defense." alt="AI Engineer | Cybersecurity Researcher | Full Stack Developer" />
+
+  <p>
+    <a href="https://www.linkedin.com/in/palekarudayan/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="mailto:ukpalekar05@gmail.com"><img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+    <a href="https://github.com/3447-OFFICIAL"><img src="https://img.shields.io/github/followers/3447-OFFICIAL?label=Followers&style=for-the-badge&logo=github&color=181717" alt="GitHub followers" /></a>
+    <img src="https://komarev.com/ghpvc/?username=3447-OFFICIAL&style=for-the-badge&color=7c3aed&label=Profile+Views" alt="Profile views" />
   </p>
 
-  <p align="center">
-    <a href="https://www.linkedin.com/in/palekarudayan/" target="_blank">
-      <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="mailto:ukpalekar05@gmail.com">
-      <img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-  </p>
 </div>
 
-<br>
-
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="" />
 
 ## 🏛️ Executive Summary
 
-I am a Software Engineer and Researcher operating at the intersection of **Artificial Intelligence** and **Cybersecurity**. My work is dedicated to architecting institutional-grade, multi-agent AI systems and ensuring these platforms are mathematically robust and practically secure against emerging threat vectors.
+> I am a Software Engineer and Researcher operating at the intersection of **Artificial Intelligence** and **Cybersecurity**. My work is dedicated to architecting institutional-grade, multi-agent AI systems and ensuring these platforms are mathematically robust and practically secure against emerging threat vectors.
+>
+> By combining a rigorous academic approach to machine learning with adversarial security paradigms, I build intelligent systems that solve complex analytical problems—from automated quantitative finance engines to secure legal RAG architectures. My long-term vision is to advance the secure integration of artificial intelligence into critical infrastructure, finance, and enterprise ecosystems.
 
-By combining a rigorous academic approach to machine learning with adversarial security paradigms, I build intelligent systems that solve complex analytical problems—from automated quantitative finance engines to secure legal RAG architectures. My long-term vision is to advance the secure integration of artificial intelligence into critical infrastructure, finance, and enterprise ecosystems.
-
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="" />
 
 ## 🚀 Featured Projects
 
@@ -39,11 +33,9 @@ By combining a rigorous academic approach to machine learning with adversarial s
       <ul>
         <li><strong>Focus:</strong> Institutional Finance, Due Diligence Automation</li>
         <li><strong>Capabilities:</strong> Monte Carlo Forecasting, Multi-Agent Analytics</li>
-        <li><strong>Status:</strong> Active Development</li>
+        <li><strong>Status:</strong> <img src="https://img.shields.io/badge/Active_Development-22c55e?style=flat-square" alt="Active Development" /></li>
       </ul>
-      <p align="center">
-        <a href="https://github.com/3447-OFFICIAL/VentureLens-AI"><b>View Repository ➔</b></a>
-      </p>
+      <p align="center"><a href="https://github.com/3447-OFFICIAL/VentureLens-AI"><img src="https://img.shields.io/badge/View_Repository_➔-0d1117?style=for-the-badge&logo=github" alt="View Repository" /></a></p>
     </td>
     <td width="50%" valign="top">
       <h3 align="center">📈 AI Hedge Fund Simulator</h3>
@@ -51,11 +43,9 @@ By combining a rigorous academic approach to machine learning with adversarial s
       <ul>
         <li><strong>Focus:</strong> Institutional Finance, Risk Analytics</li>
         <li><strong>Architecture:</strong> Multi-Agent Systems (MARL), Portfolio Intelligence</li>
-        <li><strong>Status:</strong> Stable Release</li>
+        <li><strong>Status:</strong> <img src="https://img.shields.io/badge/Stable_Release-3b82f6?style=flat-square" alt="Stable Release" /></li>
       </ul>
-      <p align="center">
-        <a href="https://github.com/3447-OFFICIAL/ai-hedge-fund-simulator"><b>View Repository ➔</b></a>
-      </p>
+      <p align="center"><a href="https://github.com/3447-OFFICIAL/ai-hedge-fund-simulator"><img src="https://img.shields.io/badge/View_Repository_➔-0d1117?style=for-the-badge&logo=github" alt="View Repository" /></a></p>
     </td>
   </tr>
   <tr>
@@ -65,11 +55,9 @@ By combining a rigorous academic approach to machine learning with adversarial s
       <ul>
         <li><strong>Focus:</strong> Financial Intelligence, SEC Filing Analysis</li>
         <li><strong>Capabilities:</strong> Research Automation, NLP Pipelines</li>
-        <li><strong>Status:</strong> Active Maintenance</li>
+        <li><strong>Status:</strong> <img src="https://img.shields.io/badge/Active_Maintenance-f59e0b?style=flat-square" alt="Active Maintenance" /></li>
       </ul>
-      <p align="center">
-        <a href="https://github.com/3447-OFFICIAL/equity-research-analyst"><b>View Repository ➔</b></a>
-      </p>
+      <p align="center"><a href="https://github.com/3447-OFFICIAL/equity-research-analyst"><img src="https://img.shields.io/badge/View_Repository_➔-0d1117?style=for-the-badge&logo=github" alt="View Repository" /></a></p>
     </td>
     <td width="50%" valign="top">
       <h3 align="center">⚖️ NyayaDraft</h3>
@@ -77,16 +65,18 @@ By combining a rigorous academic approach to machine learning with adversarial s
       <ul>
         <li><strong>Focus:</strong> Legal AI, Knowledge Retrieval</li>
         <li><strong>Innovation:</strong> Domain-Specific RAG Architecture</li>
-        <li><strong>Status:</strong> Stable Release</li>
+        <li><strong>Status:</strong> <img src="https://img.shields.io/badge/Stable_Release-3b82f6?style=flat-square" alt="Stable Release" /></li>
       </ul>
-      <p align="center">
-        <a href="https://github.com/3447-OFFICIAL/nyayadraft"><b>View Repository ➔</b></a>
-      </p>
+      <p align="center"><a href="https://github.com/3447-OFFICIAL/nyayadraft"><img src="https://img.shields.io/badge/View_Repository_➔-0d1117?style=for-the-badge&logo=github" alt="View Repository" /></a></p>
     </td>
   </tr>
 </table>
 
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="" />
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ## 🔒 Cybersecurity Research & Security Engineering
 
@@ -107,7 +97,8 @@ My cybersecurity research focuses on the defense of intelligent systems and clou
 * Quantum Legal Hybrid Attacks
 * AI Governance
 
----
+</td>
+<td width="50%" valign="top">
 
 ## 🧠 Artificial Intelligence & Intelligent Systems
 
@@ -121,93 +112,98 @@ My AI engineering portfolio is driven by a focus on scalable, autonomous decisio
 * Decision Intelligence
 * AI Governance
 
----
+</td>
+</tr>
+</table>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="" />
 
 ## ⚙️ Technical Expertise Matrix
 
 <div align="center">
-  
+
 ### 💻 Programming
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=java&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 
 ### 🧠 Artificial Intelligence
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![Llama](https://img.shields.io/badge/Llama-043C74?style=flat-square&logo=meta&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-F9AB00?style=flat-square&logo=huggingface&logoColor=white)
-![Vector Databases](https://img.shields.io/badge/Vector_Databases-0D1117?style=flat-square&logo=database&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG_Pipelines-000000?style=flat-square)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Llama](https://img.shields.io/badge/Llama-043C74?style=for-the-badge&logo=meta&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-F9AB00?style=for-the-badge&logo=huggingface&logoColor=white)
+![Vector Databases](https://img.shields.io/badge/Vector_Databases-0D1117?style=for-the-badge&logo=database&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG_Pipelines-000000?style=for-the-badge)
 
 ### 🛡️ Cybersecurity
-![Threat Modeling](https://img.shields.io/badge/Threat_Modeling-E53935?style=flat-square)
-![OWASP](https://img.shields.io/badge/OWASP-000000?style=flat-square&logo=owasp&logoColor=white)
-![SIEM](https://img.shields.io/badge/SIEM-107C10?style=flat-square)
-![Security Engineering](https://img.shields.io/badge/Security_Engineering-4A154B?style=flat-square)
-![Cloud Security](https://img.shields.io/badge/Cloud_Security-232F3E?style=flat-square)
-![Secure SDLC](https://img.shields.io/badge/Secure_SDLC-007ACC?style=flat-square)
-![Pentesting](https://img.shields.io/badge/Penetration_Testing-D32F2F?style=flat-square)
-![Risk Assessment](https://img.shields.io/badge/Risk_Assessment-FF8F00?style=flat-square)
+![Threat Modeling](https://img.shields.io/badge/Threat_Modeling-E53935?style=for-the-badge)
+![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)
+![SIEM](https://img.shields.io/badge/SIEM-107C10?style=for-the-badge)
+![Security Engineering](https://img.shields.io/badge/Security_Engineering-4A154B?style=for-the-badge)
+![Cloud Security](https://img.shields.io/badge/Cloud_Security-232F3E?style=for-the-badge)
+![Secure SDLC](https://img.shields.io/badge/Secure_SDLC-007ACC?style=for-the-badge)
+![Pentesting](https://img.shields.io/badge/Penetration_Testing-D32F2F?style=for-the-badge)
+![Risk Assessment](https://img.shields.io/badge/Risk_Assessment-FF8F00?style=for-the-badge)
 
 ### ☁️ Cloud & Infrastructure
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge)
 
 ### 📊 Data Engineering
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apache-spark&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apache-spark&logoColor=white)
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="" />
 
 ## 🔬 Research & Publications
 
-### Quantum Legal Hybrid Attacks: A Multidisciplinary Analysis of Threats, Liabilities, and Strategic Defenses
+<table><tr><td>
+
+### 📄 Quantum Legal Hybrid Attacks: A Multidisciplinary Analysis of Threats, Liabilities, and Strategic Defenses
 *An ongoing investigation into the vulnerabilities emerging at the intersection of quantum computing, advanced generative AI, and digital legal frameworks.*
 
 *   **Research Interests:** Mapping the threat landscape where deterministic cryptography fails, allowing LLMs to exploit legal and compliance blind spots.
 *   **Ongoing Work:** Prototyping quantum-safe RAG environments and adversarial testing against state-of-the-art legal AI models.
 *   **Future Publications:** Preparing whitepapers on defensive strategies for institutional AI governance against hybrid cyber-legal attacks.
 
+</td></tr></table>
 
----
-
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="" />
 
 ## 📊 GitHub Analytics
 
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=3447-OFFICIAL&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="180em" src="https://streak-stats.demolab.com?user=3447-OFFICIAL&theme=tokyonight&hide_border=true" />
-</p>
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=3447-OFFICIAL&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="180em" src="https://streak-stats.demolab.com?user=3447-OFFICIAL&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <br>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=3447-OFFICIAL&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=3447-OFFICIAL&theme=tokyonight" alt="Profile details" />
+  <br>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=3447-OFFICIAL&theme=tokyonight" alt="Repos per language" />
+  <br><br>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=3447-OFFICIAL&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution graph" />
+  <br><br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/3447-OFFICIAL/3447-OFFICIAL/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/3447-OFFICIAL/3447-OFFICIAL/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/3447-OFFICIAL/3447-OFFICIAL/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake" />
+  </picture>
+</div>
 
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=3447-OFFICIAL&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=3447-OFFICIAL&theme=github_dark" />
-</p>
-
-<p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=3447-OFFICIAL&theme=github_dark" />
-</p>
-
-
----
-
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="" />
 
 ## 🗺️ Professional Roadmap
 
@@ -220,19 +216,29 @@ timeline
     Future : AI Security Research Engineer / Founder : Spearheading innovation in secure AI governance and cyber defense technologies.
 ```
 
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="" />
 
 ## ⚡ Current Focus Dashboard
+
+<table>
+<tr>
+<td width="33%" valign="top">
 
 **🟢 Currently Building:**
 *   `AI Hedge Fund Simulator`
 *   `AI Equity Research Analyst`
 *   `VentureLens AI`
 
+</td>
+<td width="33%" valign="top">
+
 **🟡 Currently Researching:**
 *   LLM Security & Prompt Injection Mitigations
 *   Secure Agentic AI Frameworks
 *   Quantum-Safe Architectures
+
+</td>
+<td width="33%" valign="top">
 
 **📚 Currently Learning:**
 *   Advanced Cybersecurity Techniques
@@ -240,16 +246,18 @@ timeline
 *   Quantitative Finance Modeling
 *   AI Governance & Compliance
 
----
+</td>
+</tr>
+</table>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="" />
 
 ## 🔮 Future Vision
 
 My trajectory is defined by a commitment to **Research-Driven Engineering**. I am dedicated to building **Secure AI** systems that operate safely within critical enterprise environments. By bridging the gap between cutting-edge Artificial Intelligence and robust Cyber Defense, I strive to ensure responsible AI adoption and maintain technology leadership in an increasingly complex threat landscape.
 
 <div align="center">
-  <i>"The future of engineering is not just architecting intelligence; it is securing it."</i>
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" />
+  <br>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1500&color=A78BFA&center=true&vCenter=true&width=800&lines=%22The+future+of+engineering+is+not+just+architecting+intelligence%3B;it+is+securing+it.%22" alt='"The future of engineering is not just architecting intelligence; it is securing it."' />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="" />
 </div>

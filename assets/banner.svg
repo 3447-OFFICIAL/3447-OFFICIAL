@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="100%" role="img" aria-label="Building Secure Intelligent Systems — AI Engineer | Cybersecurity Researcher | Full Stack Developer">
+  <defs>
+    <linearGradient id="bn-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#111a33"/>
+    </linearGradient>
+    <linearGradient id="bn-name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"><animate attributeName="stop-color" values="#22d3ee;#a78bfa;#f472b6;#22d3ee" dur="6s" repeatCount="indefinite"/></stop>
+      <stop offset="1" stop-color="#a78bfa"><animate attributeName="stop-color" values="#a78bfa;#f472b6;#22d3ee;#a78bfa" dur="6s" repeatCount="indefinite"/></stop>
+    </linearGradient>
+    <linearGradient id="bn-scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/><stop offset=".5" stop-color="#22d3ee" stop-opacity=".3"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="bn-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+    <filter id="bn-blur"><feGaussianBlur stdDeviation="40"/></filter>
+    <clipPath id="bn-clip"><rect width="1200" height="420" rx="20"/></clipPath>
+  </defs>
+  <style><![CDATA[
+    .mono{font-family:'Fira Code',Consolas,monospace}
+    .sans{font-family:'Segoe UI',Inter,Helvetica,Arial,sans-serif}
+    .role{opacity:0;animation:bnRole 12s infinite}
+    .r2{animation-delay:4s}.r3{animation-delay:8s}
+    @keyframes bnRole{0%,2%{opacity:0}5%,30%{opacity:1}33%,100%{opacity:0}}
+    .cur{animation:bnBlink 1s steps(1) infinite}
+    @keyframes bnBlink{50%{opacity:0}}
+    .ln{opacity:0;animation:bnLine .4s forwards}
+    @keyframes bnLine{to{opacity:1}}
+    .pulse{animation:bnPulse 1.6s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+    @keyframes bnPulse{50%{opacity:.3;transform:scale(1.6)}}
+    .scan{animation:bnScan 4.5s linear infinite}
+    @keyframes bnScan{from{transform:translateY(-60px)}to{transform:translateY(440px)}}
+    .orb{animation:bnOrb 7s ease-in-out infinite alternate}
+    @keyframes bnOrb{to{transform:translate(30px,20px)}}
+    @media (prefers-reduced-motion:reduce){.role,.ln,.cur,.pulse,.scan,.orb{animation:none;opacity:1}.r2,.r3{opacity:0}}
+  ]]></style>
+  <g clip-path="url(#bn-clip)">
+    <rect width="1200" height="420" fill="url(#bn-bg)"/>
+    <rect width="1200" height="420" fill="url(#bn-grid)" opacity=".6"/>
+    <circle class="orb" cx="180" cy="80" r="120" fill="#7c3aed" opacity=".35" filter="url(#bn-blur)"/>
+    <circle class="orb" cx="1050" cy="360" r="140" fill="#0891b2" opacity=".35" filter="url(#bn-blur)"/>
+
+    <circle cx="50" cy="44" r="7" fill="#ef4444"/><circle cx="72" cy="44" r="7" fill="#f59e0b"/><circle cx="94" cy="44" r="7" fill="#10b981"/>
+    <rect x="50" y="78" width="230" height="30" rx="15" fill="#052e2b" stroke="#10b981" stroke-opacity=".6"/>
+    <circle class="pulse" cx="70" cy="93" r="5" fill="#10b981"/>
+    <text x="84" y="98" class="mono" font-size="13" fill="#6ee7b7" font-weight="600">CURRENTLY BUILDING</text>
+    <text x="50" y="150" class="mono" font-size="18" fill="#64748b">$ whoami --verbose</text>
+    <text x="48" y="205" class="sans" font-size="38" font-weight="800" fill="url(#bn-name)">Building Secure Intelligent Systems</text>
+    <g class="mono" font-size="22" font-weight="600">
+      <text class="role" x="50" y="250" fill="#22d3ee">&gt; AI Engineer</text>
+      <text class="role r2" x="50" y="250" fill="#a78bfa">&gt; Cybersecurity Researcher</text>
+      <text class="role r3" x="50" y="250" fill="#f472b6">&gt; Full Stack Developer</text>
+    </g>
+    <text class="sans" font-size="16" fill="#cbd5e1"><tspan x="50" y="295">Researching and Engineering Secure AI Systems</tspan><tspan x="50" y="318">for Enterprise, Finance, and Cyber Defense.</tspan></text>
+
+    <rect x="640" y="60" width="510" height="300" rx="14" fill="#0f172a" opacity=".95" stroke="#334155"/>
+    <rect x="640" y="60" width="510" height="36" rx="14" fill="#1e293b"/>
+    <rect x="640" y="82" width="510" height="14" fill="#1e293b"/>
+    <text x="664" y="84" class="mono" font-size="13" fill="#94a3b8">current_focus.py</text>
+    <g class="mono" font-size="15">
+      <text class="ln" style="animation-delay:.3s" x="664" y="130"><tspan fill="#c084fc">building</tspan><tspan fill="#e2e8f0"> = [</tspan></text>
+      <text class="ln" style="animation-delay:.8s" x="690" y="156" fill="#86efac">"AI Hedge Fund Simulator",</text>
+      <text class="ln" style="animation-delay:1.3s" x="690" y="182" fill="#86efac">"AI Equity Research Analyst",</text>
+      <text class="ln" style="animation-delay:1.8s" x="690" y="208" fill="#86efac">"VentureLens AI",</text>
+      <text class="ln" style="animation-delay:2.3s" x="664" y="234" fill="#e2e8f0">]</text>
+      <text class="ln" style="animation-delay:2.8s" x="664" y="272"><tspan fill="#c084fc">researching</tspan><tspan fill="#e2e8f0"> = </tspan><tspan fill="#86efac">"LLM Security"</tspan></text>
+      <text class="ln" style="animation-delay:3.4s" x="664" y="318" fill="#64748b"># securing intelligence</text>
+    </g>
+    <rect class="cur" x="886" y="304" width="10" height="18" fill="#22d3ee"/>
+
+    <rect class="scan" x="0" y="0" width="1200" height="50" fill="url(#bn-scan)"/>
+  </g>
+</svg>
