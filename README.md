@@ -13,15 +13,51 @@
 
 </div>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="" />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
-## 🏛️ Executive Summary
+## <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30" alt="wave" /> 🏛️ Executive Summary
 
 > I am a Software Engineer and Researcher operating at the intersection of **Artificial Intelligence** and **Cybersecurity**. My work is dedicated to architecting institutional-grade, multi-agent AI systems and ensuring these platforms are mathematically robust and practically secure against emerging threat vectors.
 >
 > By combining a rigorous academic approach to machine learning with adversarial security paradigms, I build intelligent systems that solve complex analytical problems—from automated quantitative finance engines to secure legal RAG architectures. My long-term vision is to advance the secure integration of artificial intelligence into critical infrastructure, finance, and enterprise ecosystems.
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="" />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
+
+## 💼 Professional Experience
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧑‍💻 Full Stack Development Analyst
+**DeepCytes Cyber Labs (UK)** · `Jul 2026 - Present`
+
+- Build and maintain full-stack modules with attention to secure coding, input validation and vulnerability prevention.
+- Transitioned from the Cyber Security Analyst Fellowship into a development role, applying security knowledge to production feature work.
+
+</td>
+<td width="50%" valign="top">
+
+### 🛡️ Cyber Security Analyst Fellow
+**DeepCytes Cyber Labs (UK)** · `Apr 2026 - Jun 2026`
+
+- Conducted vulnerability assessments and translated findings into risk reports; researched attack vectors and security tooling.
+- Collaborated with an international team on cybersecurity research and awareness initiatives.
+
+</td>
+</tr>
+</table>
+
+## 🎓 Education
+
+<table><tr><td>
+
+**B.Tech, Computer Science and Engineering** · MIT World Peace University, Pune · `2023 - 2027 (expected)`<br>
+Relevant coursework: Data Structures & Algorithms, Database Systems, Software Engineering, Machine Learning.
+
+</td></tr></table>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
 ## 🚀 Featured Projects
 
@@ -72,7 +108,16 @@
   </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="" />
+### 🛠️ Selected Development Projects
+
+| Project | Description | Stack |
+|---|---|---|
+| 🗳️ [**SecureVote - Online Voting Platform**](https://github.com/3447-OFFICIAL/SecureVote-Secure-Online-Voting-System) | Contributed to a four-member team building a voting platform with a React/Next.js frontend, Spring Boot REST backend and MySQL database. Implemented a SHA-256 audit chain and Merkle Root election seal to support tamper detection and vote verification. | `React / Next.js` `TypeScript` `Spring Boot` `MySQL` |
+| 📚 [**Book Reviews API**](https://github.com/3447-OFFICIAL/expressBookReviews) | Implemented REST routes for book lookup by ISBN, author and title, plus user registration, login and review management. | `Node.js` `Express.js` `JavaScript` `JWT` |
+| 💰 [**Budget Allocation Application**](https://github.com/3447-OFFICIAL/Budget-Allocation-Application-in-REACT) | Built a component-based interface displaying department allocations, total expenses and remaining budget; managed shared state with Context API and useReducer. | `React.js` `Context API` `Bootstrap` |
+
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
 <table>
 <tr>
@@ -116,7 +161,7 @@ My AI engineering portfolio is driven by a focus on scalable, autonomous decisio
 </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="" />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
 ## ⚙️ Technical Expertise Matrix
 
@@ -128,6 +173,20 @@ My AI engineering portfolio is driven by a focus on scalable, autonomous decisio
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+
+### 🌐 Full Stack Development
+![React.js](https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ### 🧠 Artificial Intelligence
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
@@ -166,7 +225,7 @@ My AI engineering portfolio is driven by a focus on scalable, autonomous decisio
 
 </div>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="" />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
 ## 🔬 Research & Publications
 
@@ -181,9 +240,13 @@ My AI engineering portfolio is driven by a focus on scalable, autonomous decisio
 
 </td></tr></table>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="" />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
 ## 📊 GitHub Analytics
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=3447-OFFICIAL&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1" width="100%" alt="GitHub trophies" />
+</div>
 
 <div align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=3447-OFFICIAL&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
@@ -203,7 +266,7 @@ My AI engineering portfolio is driven by a focus on scalable, autonomous decisio
   </picture>
 </div>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="" />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
 ## 🗺️ Professional Roadmap
 
@@ -216,7 +279,7 @@ timeline
     Future : AI Security Research Engineer / Founder : Spearheading innovation in secure AI governance and cyber defense technologies.
 ```
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="" />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
 ## ⚡ Current Focus Dashboard
 
@@ -250,7 +313,7 @@ timeline
 </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="" />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
 ## 🔮 Future Vision
 
