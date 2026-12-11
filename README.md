@@ -1,8 +1,8 @@
 <div align="center">
 
-  <img src="assets/banner.svg?v=1" width="100%" alt="Building Secure Intelligent Systems — AI Engineer | Cybersecurity Researcher | Full Stack Developer" />
+  <img src="assets/banner.svg?v=2" width="100%" alt="Building Secure Intelligent Systems — AI Engineer | Cybersecurity Researcher | Full Stack Developer" />
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=AI+Engineer+%7C+Cybersecurity+Researcher+%7C+Full+Stack+Developer;Researching+and+Engineering+Secure+AI+Systems;for+Enterprise%2C+Finance%2C+and+Cyber+Defense." alt="AI Engineer | Cybersecurity Researcher | Full Stack Developer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=22D3EE&center=true&vCenter=true&width=900&lines=AI+Engineer+%7C+Cybersecurity+Researcher+%7C+Full+Stack+Developer;Researching+and+Engineering+Secure+AI+Systems;for+Enterprise%2C+Finance%2C+and+Cyber+Defense." alt="AI Engineer | Cybersecurity Researcher | Full Stack Developer" />
 
   <p>
     <a href="https://www.linkedin.com/in/palekarudayan/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -321,6 +321,6 @@ My trajectory is defined by a commitment to **Research-Driven Engineering**. I a
 
 <div align="center">
   <br>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1500&color=A78BFA&center=true&vCenter=true&width=800&lines=%22The+future+of+engineering+is+not+just+architecting+intelligence%3B;it+is+securing+it.%22" alt='"The future of engineering is not just architecting intelligence; it is securing it."' />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1500&color=A78BFA&center=true&vCenter=true&width=900&lines=%22The+future+of+engineering+is+not+just+architecting+intelligence%3B;it+is+securing+it.%22" alt='"The future of engineering is not just architecting intelligence; it is securing it."' />
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="" />
 </div>

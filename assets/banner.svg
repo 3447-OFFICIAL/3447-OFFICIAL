@@ -45,7 +45,7 @@
     <circle class="pulse" cx="70" cy="93" r="5" fill="#10b981"/>
     <text x="84" y="98" class="mono" font-size="13" fill="#6ee7b7" font-weight="600">CURRENTLY BUILDING</text>
     <text x="50" y="150" class="mono" font-size="18" fill="#64748b">$ whoami --verbose</text>
-    <text x="48" y="205" class="sans" font-size="38" font-weight="800" fill="url(#bn-name)">Building Secure Intelligent Systems</text>
+    <text x="48" y="205" class="sans" font-size="34" font-weight="800" fill="url(#bn-name)" textLength="560" lengthAdjust="spacingAndGlyphs">Building Secure Intelligent Systems</text>
     <g class="mono" font-size="22" font-weight="600">
       <text class="role" x="50" y="250" fill="#22d3ee">&gt; AI Engineer</text>
       <text class="role r2" x="50" y="250" fill="#a78bfa">&gt; Cybersecurity Researcher</text>
